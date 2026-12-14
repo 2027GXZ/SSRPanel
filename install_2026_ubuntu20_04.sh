@@ -166,9 +166,9 @@ ip_landing_init(){
 
     read -p "是否下载被控端文件? [y/N]: " down_files_1
     if [[ "$down_files_1" =~ ^[yY]$ ]]; then
-        wget -q --show-progress http://eltty.elttycn.com/gost -O /usr/bin/gost
+        wget -q --show-progress http://65.49.211.33/gost -O /usr/bin/gost
         chmod +x /usr/bin/gost
-        wget -q --show-progress http://eltty.elttycn.com/iptables_gost -O /usr/bin/iptables_gost
+        wget -q --show-progress http://65.49.211.33/iptables_gost -O /usr/bin/iptables_gost
         chmod +x /usr/bin/iptables_gost
         echo -e "${green}✓ 文件下载完成${plain}"
     fi
